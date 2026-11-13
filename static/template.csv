@@ -1,0 +1,4 @@
+account,symbol,time,side,qty,price,fees,multiplier,pos_effect
+Example,NVDA,2026-01-05 09:35:00,BUY,100,150,0.50,1,TO OPEN
+Example,NVDA,2026-01-05 09:42:00,SELL,50,151,0.25,1,TO CLOSE
+Example,NVDA,2026-01-05 09:48:00,SELL,50,152,0.25,1,TO CLOSE
