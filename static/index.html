@@ -1,9 +1,58 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Edge Journal � Trading workspace</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Edge Journal — Trading workspace</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
 <body>
-<aside class="sidebar"><a class="brand" href="/" aria-label="Edge Journal home"><span class="mark">?</span> edge<span class="brand-light">journal</span></a><div class="workspace">PERSONAL WORKSPACE</div><nav aria-label="Main navigation"><button data-view="dashboard" class="active"><span>?</span> Overview</button><button data-view="trades"><span>?</span> Trade journal</button><button data-view="calendar"><span>?</span> Calendar</button><button data-view="reports"><span>?</span> Performance</button><button data-view="imports"><span>?</span> Import & data</button></nav><div class="sidebar-bottom"><span class="status-dot"></span> Local & private<p>Your trades stay on this computer.</p><div class="avatar">MR</div> Mike's trading desk</div></aside>
-<main><header><div><div class="eyebrow">YOUR PROCESS. YOUR EDGE.</div><h1 id="page-title">Trading overview</h1><p id="page-subtitle">A clear view of your execution and performance.</p></div><div class="actions"><button id="import-top">? Import trades</button><button id="add-top" class="primary">+ Log trade</button></div></header>
-<section class="filterbar" aria-label="Trade filters"><div class="filter-group"><label>From<input id="from" type="date"></label><label>To<input id="to" type="date"></label><label>Account<select id="account-filter"><option value="">All accounts</option></select></label><label>Symbol / strategy / tag<input id="search" placeholder="Search your trades." type="search"></label></div><button id="clear-filters" class="text-button">Reset filters</button></section>
-<div id="notice" role="status"></div><div id="content"></div><footer>Closed-trade results after imported fees � USD � Timestamps as exported</footer></main>
-<dialog id="modal"><div id="modal-content"></div><button class="modal-close" id="close-modal" aria-label="Close dialog">x</button></dialog><div id="toast" role="status"></div>
-</body></html>
+  <aside class="sidebar">
+    <a class="brand" href="/" aria-label="Edge Journal home"><span class="mark">↗</span> edge<span class="brand-light">journal</span></a>
+    <div class="workspace">PERSONAL WORKSPACE</div>
+    <nav aria-label="Main navigation">
+      <button data-view="dashboard" class="active"><span>▦</span> Overview</button>
+      <button data-view="trades"><span>▤</span> Trade journal</button>
+      <button data-view="calendar"><span>▦</span> Calendar</button>
+      <button data-view="reports"><span>◔</span> Performance</button>
+      <button data-view="imports"><span>⇅</span> Import &amp; data</button>
+    </nav>
+    <div class="sidebar-bottom">
+      <span class="status-dot"></span> Local &amp; private
+      <p>Your trades stay on this computer.</p>
+      <div class="avatar">EJ</div> Local trading desk
+    </div>
+  </aside>
+  <main>
+    <header>
+      <div>
+        <div class="eyebrow">YOUR PROCESS. YOUR EDGE.</div>
+        <h1 id="page-title">Trading overview</h1>
+        <p id="page-subtitle">A clear view of your execution and performance.</p>
+      </div>
+      <div class="actions">
+        <button id="import-top">↑ Import trades</button>
+        <button id="add-top" class="primary">+ Log trade</button>
+      </div>
+    </header>
+    <section class="filterbar" aria-label="Trade filters">
+      <div class="filter-group">
+        <label>From<input id="from" type="date"></label>
+        <label>To<input id="to" type="date"></label>
+        <label>Account<select id="account-filter"><option value="">All accounts</option></select></label>
+        <label>Symbol / strategy / tag<input id="search" placeholder="Search your trades." type="search"></label>
+      </div>
+      <button id="clear-filters" class="text-button">Reset filters</button>
+    </section>
+    <div id="notice" role="status"></div>
+    <div id="content"></div>
+    <footer>Closed-trade results after imported fees · USD · Timestamps as exported</footer>
+  </main>
+  <dialog id="modal">
+    <div id="modal-content"></div>
+    <button class="modal-close" id="close-modal" aria-label="Close dialog">×</button>
+  </dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>
